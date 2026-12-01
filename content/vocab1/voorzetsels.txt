@@ -1,0 +1,40 @@
+de|van / uit|prep|A0|Eu sou de Amsterdã.|Ik kom uit Amsterdam.
+em|in / op / aan|prep|A0|Eu moro em Utrecht.|Ik woon in Utrecht.
+para|voor / naar|prep|A0|Este presente é para você.|Dit cadeau is voor jou.
+por|door / via / per|prep|A1|Eu passo por essa rua todo dia.|Ik loop elke dag door deze straat.
+com|met|prep|A0|Eu falo com o meu chefe.|Ik praat met mijn baas.
+sem|zonder|prep|A1|Eu tomo café sem açúcar.|Ik drink koffie zonder suiker.
+sobre|over / op|prep|A1|Eu li um livro sobre o Brasil.|Ik las een boek over Brazilië.
+entre|tussen|prep|A1|A farmácia fica entre o banco e a padaria.|De apotheek zit tussen de bank en de bakker.
+contra|tegen|prep|A2|Nós jogamos contra o time do bairro.|Wij spelen tegen het team van de wijk.
+durante|tijdens|prep|A2|Eu estudo durante a semana.|Ik studeer tijdens de week.
+ao lado de|naast|prep|A1|O banco fica ao lado da farmácia.|De bank is naast de apotheek.
+em frente a|tegenover|prep|A1|O hotel fica em frente à praia.|Het hotel ligt tegenover het strand.
+atrás de|achter|prep|A1|O carro está atrás do prédio.|De auto staat achter het gebouw.
+na frente de|voor (ruimtelijk)|prep|A1|Eu espero na frente do cinema.|Ik wacht voor de bioscoop.
+perto de|dicht bij|prep|A1|Eu moro perto do trabalho.|Ik woon dicht bij mijn werk.
+longe de|ver van|prep|A1|A escola fica longe de casa.|De school is ver van huis.
+dentro de|binnen in|prep|A1|As chaves estão dentro da bolsa.|De sleutels zitten in de tas.
+fora de|buiten|prep|A2|O cachorro está fora de casa.|De hond is buiten het huis.
+em cima de|bovenop|prep|A1|O livro está em cima da mesa.|Het boek ligt op de tafel.
+embaixo de|onder|prep|A1|O gato dorme embaixo da cama.|De kat slaapt onder het bed.
+antes de|voor (tijd)|prep|A1|Eu tomo banho antes de dormir.|Ik neem een douche voor het slapen.
+depois de|na|prep|A1|Eu vou à academia depois do trabalho.|Ik ga na het werk naar de sportschool.
+por causa de|vanwege|prep|A2|Eu cheguei tarde por causa do trânsito.|Ik kwam te laat vanwege het verkeer.
+em vez de|in plaats van|prep|A2|Eu bebo água em vez de refrigerante.|Ik drink water in plaats van frisdrank.
+a gente|wij (informeel)|pron|A1|A gente vai ao cinema hoje.|Wij gaan vandaag naar de bioscoop.
+com certeza|zeker / zeker weten|exp|A1|— Você vem? — Com certeza!|— Kom je? — Zeker weten!
+né|toch? / hè?|interj|A1|Está calor hoje, né?|Het is warm vandaag, hè?
+pode ser|dat kan|exp|A1|Pode ser, eu vou pensar.|Kan zijn, ik ga erover nadenken.
+que bom|wat fijn|exp|A1|Você passou na prova? Que bom!|Ben je geslaagd? Wat fijn!
+que pena|wat jammer|exp|A1|Você não vem? Que pena!|Kom je niet? Wat jammer!
+vamos lá|kom op / laten we beginnen|exp|A1|Vamos lá, a aula já vai começar!|Kom op, de les gaat beginnen!
+a propósito|trouwens|exp|A2|A propósito, você viu o Pedro?|Trouwens, heb je Pedro gezien?
+ainda bem|gelukkig|exp|A2|Ainda bem que você chegou!|Gelukkig dat je er bent!
+de repente|ineens|exp|A2|De repente começou a chover.|Ineens begon het te regenen.
+tomara|hopelijk|interj|A2|Tomara que faça sol amanhã!|Hopelijk is het morgen zonnig!
+à vontade|doe maar rustig / voel je thuis|exp|A2|Fique à vontade, a casa é sua!|Maak het jezelf gemakkelijk, voel je thuis!
+pois é|inderdaad / tja|exp|A2|Pois é, eu também achei estranho.|Tja, dat vond ik ook vreemd.
+faz tempo|het is lang geleden|exp|A2|Faz tempo que a gente não se vê.|Het is lang geleden dat wij elkaar zagen.
+graças a|dankzij|prep|A2|Eu passei graças à sua ajuda.|Ik ben geslaagd dankzij jouw hulp.
+sem dúvida|zonder twijfel|exp|A2|Esse é, sem dúvida, o melhor café da cidade.|Dit is zonder twijfel de beste koffie van de stad.
