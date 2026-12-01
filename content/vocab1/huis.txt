@@ -1,0 +1,43 @@
+apartamento|appartement|nm|A0|Eu moro num apartamento pequeno.|Ik woon in een klein appartement.
+prédio|flatgebouw|nm|A1|O prédio tem dez andares.|Het gebouw heeft tien verdiepingen.
+quintal|achtertuin|nm|A1|As crianças brincam no quintal.|De kinderen spelen in de achtertuin.
+varanda|balkon / veranda|nf|A1|A gente toma café na varanda.|Wij drinken koffie op het balkon.
+garagem|garage|nf|A1|O carro está na garagem.|De auto staat in de garage.
+corredor|gang|nm|A1|O banheiro fica no fim do corredor.|Het toilet is aan het eind van de gang.
+teto|plafond|nm|A1|O teto da sala é muito alto.|Het plafond van de woonkamer is erg hoog.
+chão|vloer|nm|A1|O copo caiu no chão.|Het glas viel op de grond.|pl=chãos
+elevador|lift|nm|A1|O elevador está quebrado hoje.|De lift is vandaag kapot.
+geladeira|koelkast|nf|A1|O leite está na geladeira.|De melk staat in de koelkast.
+fogão|fornuis|nm|A1|Cuidado com o fogão, está quente!|Pas op voor het fornuis, het is heet!|pl=fogões
+forno|oven|nm|A1|O bolo está no forno.|De cake zit in de oven.
+micro-ondas|magnetron|nm|A1|Eu esquento a comida no micro-ondas.|Ik warm het eten op in de magnetron.|pl=micro-ondas
+pia|gootsteen / wastafel|nf|A1|Tem louça na pia.|Er staat afwas in de gootsteen.
+chuveiro|douche|nm|A1|O chuveiro está com a água fria.|De douche heeft koud water.
+espelho|spiegel|nm|A1|Ela se olha no espelho.|Zij kijkt in de spiegel.
+toalha|handdoek|nf|A1|Você pode me dar uma toalha?|Kun je me een handdoek geven?
+sabonete|stuk zeep|nm|A2|Eu uso sabonete no chuveiro.|Ik gebruik zeep in de douche.
+travesseiro|kussen (hoofdkussen)|nm|A1|Eu durmo com dois travesseiros.|Ik slaap met twee kussens.
+cobertor|deken|nm|A1|Está frio, pegue um cobertor.|Het is koud, pak een deken.
+lençol|laken|nm|A2|Eu troquei o lençol da cama.|Ik heb het laken van het bed verschoond.|pl=lençóis
+tapete|tapijt|nm|A1|O gato dorme no tapete.|De kat slaapt op het tapijt.
+cortina|gordijn|nf|A1|Feche a cortina, por favor.|Doe het gordijn dicht, alsjeblieft.
+lâmpada|lamp (gloeilamp)|nf|A1|A lâmpada da sala queimou.|De lamp in de woonkamer is doorgebrand.
+luz|licht|nf|A1|Apague a luz, por favor.|Doe het licht uit, alsjeblieft.|pl=luzes
+ventilador|ventilator|nm|A1|Eu ligo o ventilador quando está calor.|Ik zet de ventilator aan als het warm is.
+ar-condicionado|airconditioning|nm|A1|O ar-condicionado está ligado.|De airco staat aan.
+televisão|televisie|nf|A1|A gente assiste televisão à noite.|Wij kijken 's avonds televisie.|pl=televisões
+tomada|stopcontact|nf|A2|Onde tem uma tomada aqui?|Waar is hier een stopcontact?
+aluguel|huur|nm|A1|O aluguel aqui é muito caro.|De huur is hier erg duur.|pl=aluguéis
+morador|bewoner|nm|A2|Os moradores do prédio fazem uma reunião.|De bewoners van het gebouw houden een vergadering.|f=moradora
+mudança|verhuizing / verandering|nf|A2|A mudança é no sábado.|De verhuizing is zaterdag.
+móveis|meubels|nm|A1|Eu comprei móveis novos.|Ik heb nieuwe meubels gekocht.|pl=móveis
+prateleira|plank|nf|A2|Os livros estão na prateleira.|De boeken staan op de plank.
+gaveta|la|nf|A1|A chave está na gaveta.|De sleutel ligt in de la.
+panela|pan|nf|A1|Eu cozinho o arroz numa panela.|Ik kook de rijst in een pan.
+prato|bord / gerecht|nm|A1|Pode colocar os pratos na mesa?|Kun je de borden op tafel zetten?
+garfo|vork|nm|A1|Eu preciso de um garfo.|Ik heb een vork nodig.
+faca|mes|nf|A1|A faca está muito afiada.|Het mes is erg scherp.
+colher|lepel|nf|A1|Uma colher de açúcar, por favor.|Een lepel suiker, alsjeblieft.|pl=colheres
+vassoura|bezem|nf|A2|Eu varro a casa com a vassoura.|Ik veeg het huis met de bezem.
+lixo|afval|nm|A1|Eu levo o lixo para fora.|Ik breng het afval naar buiten.
+máquina de lavar|wasmachine|nf|A2|A máquina de lavar está funcionando.|De wasmachine draait.|pl=máquinas de lavar
