@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import { MotionConfig } from "framer-motion";
 import { useProgress } from "./hooks/useProgress";
+import { useVocab } from "./hooks/useVocab";
 import { categories } from "./data/categories";
 import { modules } from "./data/modules";
 import { stories } from "./data/stories";
@@ -23,6 +24,8 @@ const TypingTest = lazy(() => import("./components/TypingTest").then((m) => ({ d
 const StoryView = lazy(() => import("./components/StoryView").then((m) => ({ default: m.StoryView })));
 const DialogueView = lazy(() => import("./components/DialogueView").then((m) => ({ default: m.DialogueView })));
 const ThemeQuiz = lazy(() => import("./components/ThemeQuiz").then((m) => ({ default: m.ThemeQuiz })));
+const VocabHome = lazy(() => import("./components/vocab/VocabHome").then((m) => ({ default: m.VocabHome })));
+const VocabSession = lazy(() => import("./components/vocab/VocabSession").then((m) => ({ default: m.VocabSession })));
 const ModuleExam = lazy(() => import("./components/ModuleExam").then((m) => ({ default: m.ModuleExam })));
 
 export type View =
@@ -31,6 +34,8 @@ export type View =
   | "stats"
   | "mywords"
   | "practice"
+  | "vocab"
+  | "vocabsession"
   | "typetest"
   | "module"
   | "theme"
@@ -66,6 +71,8 @@ export default function App() {
     recordModuleExam,
   } = useProgress();
 
+  const vocab = useVocab(progress.wordsProgress);
+  const [extraNew, setExtraNew] = useState(0);
   const [view, setView] = useState<View>("dashboard");
   const [activeCategoryId, setActiveCategoryId] = useState<string | null>(null);
   // Non-null while the current /practice session was launched from the
@@ -161,6 +168,7 @@ export default function App() {
               onSelectCategory={startCategory}
               getThemeProgress={getThemeProgress}
               onOpenModule={openModule}
+              onOpenVocab={() => navigate("vocab")}
               level={level}
             />
           )}
@@ -200,6 +208,21 @@ export default function App() {
           <Suspense fallback={<ViewLoader />}>
             {view === "dictionary" && (
               <Dictionary getWordProgress={getWordProgress} toggleFavorite={toggleFavorite} />
+            )}
+
+            {view === "vocab" && (
+              <VocabHome
+                api={vocab}
+                onStart={(n) => {
+                  setExtraNew(n);
+                  void vocab.loadPack();
+                  setView("vocabsession");
+                }}
+              />
+            )}
+
+            {view === "vocabsession" && vocab.items && (
+              <VocabSession api={vocab} extraNew={extraNew} onExit={() => setView("vocab")} />
             )}
 
             {view === "mywords" && (
