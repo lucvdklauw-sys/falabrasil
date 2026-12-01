@@ -1,0 +1,44 @@
+profissão|beroep|nf|A1|Qual é a sua profissão?|Wat is je beroep?|pl=profissões
+carreira|carrière|nf|A2|Ela tem uma carreira de sucesso.|Zij heeft een succesvolle carrière.
+cliente|klant|nmf|A1|O cliente está esperando no balcão.|De klant wacht aan de balie.
+contrato|contract|nm|A2|Eu assinei o contrato ontem.|Ik heb gisteren het contract getekend.
+currículo|cv|nm|A2|Eu enviei o meu currículo por e-mail.|Ik heb mijn cv per e-mail gestuurd.
+entrevista|sollicitatiegesprek / interview|nf|A2|A entrevista é amanhã às dez.|Het gesprek is morgen om tien uur.
+vaga|vacature / parkeerplek|nf|A2|Tem uma vaga na minha empresa.|Er is een vacature bij mijn bedrijf.
+projeto|project|nm|A1|O projeto termina em dezembro.|Het project eindigt in december.
+tarefa|taak|nf|A1|Eu terminei todas as tarefas de hoje.|Ik heb alle taken van vandaag afgerond.
+prazo|deadline / termijn|nm|A2|O prazo é sexta-feira.|De deadline is vrijdag.
+horário|tijdstip / rooster|nm|A1|Qual é o horário da reunião?|Hoe laat is de vergadering?
+expediente|kantoortijd / werktijd|nm|A2|O expediente termina às cinco.|De werkdag eindigt om vijf uur.
+folga|vrije dag|nf|A2|Amanhã é a minha folga.|Morgen is mijn vrije dag.
+aposentadoria|pensioen|nf|A2|Meu pai está perto da aposentadoria.|Mijn vader zit dicht bij zijn pensioen.
+patrão|baas (eigenaar)|nm|A2|O patrão chegou mais cedo hoje.|De baas kwam vandaag vroeger.|pl=patrões;f=patroa
+gerente|manager|nmf|A1|A gerente quer falar com você.|De manager wil je spreken.
+advogado|advocaat|nm|A1|Meu irmão é advogado.|Mijn broer is advocaat.|f=advogada
+engenheiro|ingenieur|nm|A1|Ela é engenheira numa empresa grande.|Zij is ingenieur bij een groot bedrijf.|f=engenheira
+cozinheiro|kok|nm|A2|O cozinheiro prepara o prato do dia.|De kok bereidt het daggerecht.|f=cozinheira
+vendedor|verkoper|nm|A1|O vendedor me mostrou outro modelo.|De verkoper liet me een ander model zien.|f=vendedora
+estudante|student|nmf|A1|Eu sou estudante de medicina.|Ik ben student geneeskunde.
+curso|cursus / studie|nm|A1|Eu faço um curso de inglês.|Ik volg een cursus Engels.
+aula|les / college|nf|A1|A aula começa às oito.|De les begint om acht uur.
+faculdade|universiteit / faculteit|nf|A1|Minha irmã estuda na faculdade.|Mijn zus studeert aan de universiteit.
+nota|cijfer / briefje|nf|A1|Eu tirei uma nota boa na prova.|Ik kreeg een goed cijfer voor de toets.
+diploma|diploma|nm|A2|Ele recebeu o diploma em julho.|Hij ontving zijn diploma in juli.
+matéria|vak (schoolvak)|nf|A2|Minha matéria preferida é história.|Mijn favoriete vak is geschiedenis.
+pesquisa|onderzoek|nf|A2|Eu faço uma pesquisa sobre o Brasil.|Ik doe onderzoek naar Brazilië.
+dever de casa|huiswerk|nm|A1|Você já fez o dever de casa?|Heb je je huiswerk al gedaan?|pl=deveres de casa
+estágio|stage|nm|A2|Ela faz estágio numa empresa de tecnologia.|Zij loopt stage bij een technologiebedrijf.
+mensagem|bericht|nf|A1|Eu mandei uma mensagem para ele.|Ik heb hem een bericht gestuurd.|pl=mensagens
+celular|mobiele telefoon|nm|A0|Eu esqueci o celular em casa.|Ik ben mijn telefoon thuis vergeten.
+arquivo|bestand|nm|A2|Eu salvei o arquivo no computador.|Ik heb het bestand op de computer opgeslagen.
+senha|wachtwoord|nf|A2|Eu esqueci a minha senha.|Ik ben mijn wachtwoord vergeten.
+internet|internet|nf|A1|A internet aqui é muito rápida.|Het internet is hier erg snel.
+tela|scherm|nf|A1|A tela do celular quebrou.|Het scherm van de telefoon is kapot.
+equipe|team (op het werk)|nf|A2|Nossa equipe tem dez pessoas.|Ons team bestaat uit tien mensen.
+negócio|zaak / deal|nm|A2|Ele abriu um negócio próprio.|Hij is een eigen zaak begonnen.
+serviço|dienst / klus|nm|A1|O serviço foi muito bom.|De service was erg goed.
+pagamento|betaling|nm|A2|O pagamento é feito no final do mês.|De betaling gebeurt aan het eind van de maand.
+experiência|ervaring|nf|A2|Eu tenho dois anos de experiência.|Ik heb twee jaar ervaring.
+ferramenta|gereedschap / tool|nf|A2|Essa ferramenta ajuda muito no trabalho.|Deze tool helpt veel bij het werk.
+intervalo|pauze|nm|A1|A gente tem um intervalo às três horas.|Wij hebben om drie uur pauze.
+sócio|partner / mede-eigenaar|nm|A2|Meu sócio cuida das vendas.|Mijn partner regelt de verkoop.|f=sócia
