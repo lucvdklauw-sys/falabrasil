@@ -1,0 +1,29 @@
+sim|ja|adv|A0|Sim, eu quero um café.|Ja, ik wil een koffie.
+não|nee / niet|adv|A0|Não, obrigado, eu já comi.|Nee, dank je, ik heb al gegeten.
+obrigado|bedankt|interj|A0|Muito obrigado pela ajuda!|Heel erg bedankt voor de hulp!|f=obrigada
+por favor|alsjeblieft|exp|A0|Um café, por favor.|Een koffie, alsjeblieft.
+oi|hoi|interj|A0|Oi, tudo bem com você?|Hoi, gaat het goed met je?
+tchau|doei|interj|A0|Tchau, a gente se vê amanhã!|Doei, we zien elkaar morgen!
+bom dia|goedemorgen|exp|A0|Bom dia! Você dormiu bem?|Goedemorgen! Heb je goed geslapen?
+boa noite|goedenavond / welterusten|exp|A0|Boa noite, até amanhã!|Goedenavond, tot morgen!
+desculpa|sorry|interj|A0|Desculpa, eu cheguei atrasado.|Sorry, ik kwam te laat.
+com licença|pardon / mag ik even|exp|A0|Com licença, onde fica o banheiro?|Pardon, waar is het toilet?
+de nada|graag gedaan|exp|A0|— Obrigado! — De nada.|— Bedankt! — Graag gedaan.
+tudo bem|alles goed|exp|A0|Tudo bem, e você?|Goed hoor, en met jou?
+nome|naam|nm|A0|Qual é o seu nome?|Wat is je naam?
+idade|leeftijd|nf|A0|Qual é a sua idade?|Hoe oud ben je?
+hora|uur / tijd|nf|A0|Que horas são agora?|Hoe laat is het nu?
+dia|dag|nm|A0|Hoje é um dia lindo.|Vandaag is het een mooie dag.
+noite|nacht / avond|nf|A0|À noite a gente janta em casa.|'s Avonds eten wij thuis.
+manhã|ochtend|nf|A0|Eu corro todas as manhãs.|Ik ren elke ochtend.|pl=manhãs
+tarde|middag|nf|A1|Eu trabalho em casa à tarde.|Ik werk 's middags thuis.
+vez|keer|nf|A1|É a primeira vez que eu venho ao Brasil.|Het is de eerste keer dat ik naar Brazilië kom.|pl=vezes
+coisa|ding|nf|A1|Que coisa linda!|Wat een mooi ding!
+lugar|plaats|nm|A1|Esse lugar é muito tranquilo.|Deze plek is erg rustig.
+país|land|nm|A1|O Brasil é um país enorme.|Brazilië is een enorm land.|pl=países
+palavra|woord|nf|A1|Eu não sei essa palavra.|Dat woord ken ik niet.
+pergunta|vraag|nf|A1|Posso fazer uma pergunta?|Mag ik een vraag stellen?
+resposta|antwoord|nf|A1|A sua resposta está certa.|Je antwoord is goed.
+problema|probleem|nm|A1|Não tem problema!|Geen probleem!
+ajuda|hulp|nf|A1|Eu preciso de ajuda com o dever de casa.|Ik heb hulp nodig met mijn huiswerk.
+língua|taal|nf|A1|Eu estou aprendendo a língua portuguesa.|Ik leer de Portugese taal.
