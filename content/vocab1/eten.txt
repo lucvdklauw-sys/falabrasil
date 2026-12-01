@@ -1,0 +1,50 @@
+comida|eten / voedsel|nf|A0|A comida brasileira é deliciosa.|Het Braziliaanse eten is heerlijk.
+café da manhã|ontbijt|nm|A0|Eu tomo café da manhã às sete horas.|Ik ontbijt om zeven uur.
+almoço|lunch|nm|A0|O almoço está pronto!|De lunch is klaar!
+jantar|diner|nm|A1|O jantar é às oito horas.|Het avondeten is om acht uur.|pl=jantares
+lanche|snack / tussendoortje|nm|A1|Eu como um lanche à tarde.|Ik eet 's middags een tussendoortje.
+feijoada|feijoada (bonenstoofpot)|nf|A1|Aos sábados a gente come feijoada.|Op zaterdag eten wij feijoada.
+farofa|farofa (gebakken maniokmeel)|nf|A2|Eu gosto de farofa com carne.|Ik hou van farofa bij vlees.
+pão de queijo|kaasbroodje|nm|A1|Eu adoro pão de queijo com café.|Ik ben dol op kaasbroodjes bij de koffie.|pl=pães de queijo
+brigadeiro|brigadeiro (chocoladesnoepje)|nm|A2|O brigadeiro é doce típico das festas.|Brigadeiro is een typisch snoepje op feesten.
+coxinha|coxinha (gefrituurd kipsnack)|nf|A2|Eu pedi duas coxinhas.|Ik heb twee coxinhas besteld.
+churrasco|barbecue|nm|A1|No domingo a gente faz churrasco.|Op zondag houden wij een barbecue.
+tomate|tomaat|nm|A1|Eu coloco tomate na salada.|Ik doe tomaat in de salade.
+cebola|ui|nf|A1|Ela corta a cebola para o molho.|Zij snijdt de ui voor de saus.
+alho|knoflook|nm|A1|Eu uso muito alho na comida.|Ik gebruik veel knoflook in het eten.
+cenoura|wortel|nf|A1|A sopa leva cenoura e batata.|In de soep zit wortel en aardappel.
+alface|sla|nf|A1|A alface está fresquinha.|De sla is lekker vers.
+legume|groente (peulvrucht/knol)|nm|A2|Eu como legumes todos os dias.|Ik eet elke dag groenten.
+uva|druif|nf|A1|Eu quero um cacho de uvas.|Ik wil een tros druiven.
+morango|aardbei|nm|A1|O morango está doce.|De aardbei is zoet.
+abacaxi|ananas|nm|A1|O suco de abacaxi é meu favorito.|Ananassap is mijn favoriet.
+manga|mango|nf|A1|A manga está madura.|De mango is rijp.
+limão|limoen / citroen|nm|A1|Eu coloco limão na água.|Ik doe limoen in het water.|pl=limões
+abacate|avocado|nm|A1|Eu faço vitamina de abacate.|Ik maak een avocadoshake.
+melancia|watermeloen|nf|A1|Melancia é ótima no verão.|Watermeloen is heerlijk in de zomer.
+porco|varken / varkensvlees|nm|A1|Ele não come carne de porco.|Hij eet geen varkensvlees.
+presunto|ham|nm|A1|Eu quero um sanduíche de presunto e queijo.|Ik wil een boterham met ham en kaas.
+linguiça|worst|nf|A2|A linguiça está no churrasco.|De worst ligt op de barbecue.
+camarão|garnaal|nm|A1|Eu adoro camarão frito.|Ik ben dol op gebakken garnalen.|pl=camarões
+bolo|cake / taart|nm|A1|A minha avó faz um bolo delicioso.|Mijn oma maakt een heerlijke cake.
+biscoito|koekje|nm|A1|Eu comi um biscoito com o café.|Ik at een koekje bij de koffie.
+chocolate|chocola|nm|A1|Eu não resisto a chocolate.|Ik kan chocola niet weerstaan.
+sorvete|ijs|nm|A1|Vamos tomar um sorvete na praia?|Zullen we een ijsje eten op het strand?
+iogurte|yoghurt|nm|A1|Eu como iogurte com fruta de manhã.|Ik eet 's ochtends yoghurt met fruit.
+azeite|olijfolie|nm|A2|Eu tempero a salada com azeite.|Ik maak de salade aan met olijfolie.
+molho|saus|nm|A1|O molho está muito saboroso.|De saus is erg smaakvol.
+pimenta|peper (scherp)|nf|A1|Eu não gosto de pimenta.|Ik hou niet van peper.
+farinha|meel|nf|A2|Para o bolo, precisamos de farinha.|Voor de cake hebben we meel nodig.
+mel|honing|nm|A1|Eu coloco mel no chá.|Ik doe honing in de thee.
+caipirinha|caipirinha|nf|A1|Uma caipirinha, por favor!|Een caipirinha, alsjeblieft!
+água de coco|kokoswater|nf|A1|A água de coco é boa para o calor.|Kokoswater is goed tegen de hitte.
+cardápio|menukaart|nm|A1|Posso ver o cardápio, por favor?|Mag ik de menukaart zien, alsjeblieft?
+conta|rekening|nf|A1|A conta, por favor.|De rekening, alsjeblieft.
+garçom|ober|nm|A1|O garçom trouxe a nossa comida.|De ober bracht ons eten.|pl=garçons;f=garçonete
+gorjeta|fooi|nf|A2|Eu deixei uma gorjeta para o garçom.|Ik heb de ober een fooi gegeven.
+fome|honger|nf|A0|Eu estou com muita fome.|Ik heb veel honger.
+sede|dorst|nf|A0|Eu estou com sede.|Ik heb dorst.
+açaí|açaí (paarse vruchtenpap)|nm|A2|Eu como açaí depois da praia.|Ik eet açaí na het strand.
+pizza|pizza|nf|A1|A gente pede pizza no fim de semana.|Wij bestellen in het weekend pizza.
+hambúrguer|hamburger|nm|A1|Ele pediu um hambúrguer com batata frita.|Hij bestelde een hamburger met friet.|pl=hambúrgueres
+sanduíche|belegd broodje|nm|A1|Eu levo um sanduíche para o trabalho.|Ik neem een broodje mee naar mijn werk.
