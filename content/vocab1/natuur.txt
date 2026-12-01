@@ -1,0 +1,22 @@
+tempo|weer / tijd|nm|A1|O tempo está bom hoje.|Het weer is vandaag mooi.
+clima|klimaat|nm|A2|O clima do Nordeste é quente.|Het klimaat in het Noordoosten is warm.
+temperatura|temperatuur|nf|A1|A temperatura é de trinta graus.|De temperatuur is dertig graden.
+calor|hitte|nm|A1|Hoje faz muito calor.|Vandaag is het erg warm.
+neve|sneeuw|nf|A1|No Brasil quase não tem neve.|In Brazilië is bijna geen sneeuw.
+tempestade|storm / onweer|nf|A2|Uma tempestade chegou à noite.|Een storm kwam 's avonds.
+trovão|donder|nm|A2|Eu ouvi um trovão forte.|Ik hoorde een harde donderslag.|pl=trovões
+relâmpago|bliksem|nm|A2|O relâmpago iluminou o céu.|De bliksem verlichtte de lucht.
+estação do ano|jaargetijde|nf|A1|Qual é a sua estação do ano favorita?|Wat is je favoriete jaargetijde?|pl=estações do ano
+verão|zomer|nm|A1|No verão a gente vai à praia.|In de zomer gaan wij naar het strand.|pl=verões
+inverno|winter|nm|A1|O inverno no Sul é frio.|De winter in het Zuiden is koud.
+outono|herfst|nm|A1|No outono as folhas caem.|In de herfst vallen de bladeren.
+primavera|lente|nf|A1|A primavera começa em setembro.|De lente begint in september (op het zuidelijk halfrond).
+grau|graad|nm|A1|Está fazendo trinta graus lá fora.|Het is dertig graden buiten.
+previsão do tempo|weersvoorspelling|nf|A2|A previsão do tempo diz que vai chover.|De weersvoorspelling zegt dat het gaat regenen.
+cachoeira|waterval|nf|A2|A gente nadou numa cachoeira linda.|Wij zwommen in een prachtige waterval.
+lago|meer|nm|A1|O lago é muito tranquilo.|Het meer is erg rustig.
+campo|platteland / veld|nm|A1|Minha família mora no campo.|Mijn familie woont op het platteland.
+folha|blad|nf|A1|Uma folha caiu da árvore.|Een blad viel van de boom.
+grama|gras|nf|A1|As crianças brincam na grama.|De kinderen spelen in het gras.
+terra|aarde / grond|nf|A1|A terra está molhada depois da chuva.|De grond is nat na de regen.
+pedra|steen|nf|A1|Ele jogou uma pedra no lago.|Hij gooide een steen in het meer.
