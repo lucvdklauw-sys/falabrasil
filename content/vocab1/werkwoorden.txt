@@ -1,0 +1,65 @@
+dizer|zeggen|v|A1|Eu digo a verdade para você.|Ik zeg je de waarheid.|pres=digo/diz/dizemos/dizem;pret=disse/disse/dissemos/disseram
+dar|geven|v|A1|Eu dou um presente para a minha mãe.|Ik geef mijn moeder een cadeau.|pres=dou/dá/damos/dão;pret=dei/deu/demos/deram
+vir|komen|v|A1|Você vem à festa amanhã?|Kom je morgen naar het feest?|pres=venho/vem/vimos/vêm;pret=vim/veio/viemos/vieram
+ficar|blijven / worden|v|A1|Hoje eu fico em casa.|Vandaag blijf ik thuis.
+pôr|zetten / leggen|v|A1|Eu ponho o livro na mesa.|Ik leg het boek op de tafel.|pres=ponho/põe/pomos/põem;pret=pus/pôs/pusemos/puseram
+levar|meenemen / brengen|v|A1|Eu levo o cachorro ao parque.|Ik neem de hond mee naar het park.
+trazer|meebrengen|v|A1|Você pode trazer água?|Kun je water meebrengen?|pres=trago/traz/trazemos/trazem;pret=trouxe/trouxe/trouxemos/trouxeram
+pegar|pakken / nemen|v|A1|Eu pego o ônibus todos os dias.|Ik neem elke dag de bus.
+precisar|nodig hebben|v|A1|Eu preciso de ajuda.|Ik heb hulp nodig.|prep=de
+usar|gebruiken|v|A1|Eu uso o celular o dia todo.|Ik gebruik de hele dag mijn telefoon.
+começar|beginnen|v|A1|A aula começa às oito horas.|De les begint om acht uur.
+terminar|afmaken / eindigen|v|A1|Eu termino o trabalho às cinco.|Ik rond mijn werk om vijf uur af.
+aprender|leren|v|A0|Eu aprendo português todos os dias.|Ik leer elke dag Portugees.
+ensinar|lesgeven / leren (aan iemand)|v|A1|Ela ensina português para estrangeiros.|Zij geeft Portugees aan buitenlanders.
+entender|begrijpen|v|A1|Eu não entendo essa palavra.|Ik begrijp dit woord niet.
+conhecer|kennen / ontmoeten|v|A1|Eu quero conhecer o Rio de Janeiro.|Ik wil Rio de Janeiro leren kennen.
+lembrar-se|zich herinneren|v|A1|Eu me lembro do nome dele.|Ik herinner me zijn naam.|refl;prep=de
+esquecer|vergeten|v|A1|Eu esqueci a minha chave.|Ik ben mijn sleutel vergeten.
+perguntar|vragen|v|A1|Eu pergunto o preço ao vendedor.|Ik vraag de verkoper naar de prijs.
+responder|antwoorden|v|A1|Ele responde a todas as mensagens.|Hij beantwoordt alle berichten.
+chamar|roepen / noemen|v|A1|Como você se chama?|Hoe heet je?
+ligar|bellen / aanzetten|v|A1|Eu ligo para a minha mãe todo domingo.|Ik bel elke zondag mijn moeder.
+mandar|sturen|v|A1|Eu mando uma mensagem para ela.|Ik stuur haar een bericht.
+receber|ontvangen|v|A1|Eu recebo o salário no dia cinco.|Ik ontvang mijn salaris op de vijfde.
+pagar|betalen|v|A1|Eu pago a conta com cartão.|Ik betaal de rekening met een pas.
+custar|kosten|v|A1|Quanto custa esse livro?|Hoeveel kost dit boek?
+cozinhar|koken|v|A1|A gente cozinha junto aos domingos.|Wij koken samen op zondag.
+preparar|voorbereiden / bereiden|v|A1|Eu preparo o jantar às sete.|Ik bereid om zeven uur het avondeten.
+lavar|wassen|v|A1|Eu lavo a louça depois do jantar.|Ik doe de afwas na het eten.
+limpar|schoonmaken|v|A1|Ela limpa a casa aos sábados.|Zij maakt op zaterdag het huis schoon.
+arrumar|opruimen / klaarmaken|v|A1|Eu arrumo o meu quarto toda semana.|Ik ruim elke week mijn kamer op.
+cantar|zingen|v|A1|Ela canta muito bem.|Zij zingt erg goed.
+dançar|dansen|v|A1|A gente dança forró no sábado.|Wij dansen zaterdag forró.
+nadar|zwemmen|v|A1|Eu nado na piscina de manhã.|Ik zwem 's ochtends in het zwembad.
+acordar|wakker worden|v|A1|Eu acordo às seis horas.|Ik word om zes uur wakker.
+levantar-se|opstaan|v|A1|Eu me levanto às seis e meia.|Ik sta om half zeven op.|refl
+sentar-se|gaan zitten|v|A1|Pode se sentar aqui.|Je kunt hier gaan zitten.|refl
+deitar-se|gaan liggen|v|A2|Eu me deito às onze horas.|Ik ga om elf uur naar bed.|refl
+tomar|nemen / drinken|v|A1|Eu tomo café de manhã.|Ik drink 's ochtends koffie.
+parar|stoppen|v|A1|O ônibus para na esquina.|De bus stopt op de hoek.
+subir|omhoog gaan / stijgen|v|A1|Eu subo de elevador.|Ik ga met de lift omhoog.|pres=subo/sobe/subimos/sobem
+descer|naar beneden gaan / uitstappen|v|A1|Eu desço no próximo ponto.|Ik stap uit bij de volgende halte.
+voltar|terugkomen|v|A1|Eu volto para casa às seis.|Ik kom om zes uur thuis.
+passar|voorbijgaan / slagen|v|A1|O ônibus passa às oito.|De bus komt om acht uur langs.
+encontrar|vinden / ontmoeten|v|A1|Eu encontro os meus amigos no bar.|Ik ontmoet mijn vrienden in de kroeg.
+procurar|zoeken|v|A1|Eu procuro as minhas chaves.|Ik zoek mijn sleutels.
+achar|vinden / denken|v|A1|Eu acho que vai chover.|Ik denk dat het gaat regenen.
+perder|verliezen / missen|v|A1|Eu perco o ônibus quando acordo tarde.|Ik mis de bus als ik laat wakker word.|pres=perco/perde/perdemos/perdem
+ganhar|winnen / verdienen|v|A1|Nosso time ganha todos os jogos.|Ons team wint alle wedstrijden.
+escolher|kiezen|v|A1|Eu escolho o prato do dia.|Ik kies het daggerecht.
+pedir|vragen om / bestellen|v|A1|Eu peço uma água, por favor.|Ik bestel een water, alsjeblieft.|pres=peço/pede/pedimos/pedem
+sentir|voelen|v|A1|Eu sinto muito frio hoje.|Ik heb het vandaag erg koud.|pres=sinto/sente/sentimos/sentem
+amar|houden van / liefhebben|v|A1|Eu amo a minha família.|Ik hou van mijn familie.
+rir|lachen|v|A2|Eu rio muito com os meus amigos.|Ik lach veel met mijn vrienden.|pres=rio/ri/rimos/riem;pret=ri/riu/rimos/riram
+chorar|huilen|v|A1|A criança chora de sono.|Het kind huilt van de slaap.
+nascer|geboren worden|v|A2|Eu nasci em Amsterdã.|Ik ben in Amsterdam geboren.
+mudar|veranderen / verhuizen|v|A1|Eu mudo de casa no mês que vem.|Ik verhuis volgende maand.
+conseguir|lukken / kunnen|v|A1|Eu consigo entender quase tudo.|Ik kan bijna alles begrijpen.|pres=consigo/consegue/conseguimos/conseguem
+parecer|lijken|v|A2|Isso parece difícil.|Dat lijkt moeilijk.
+deixar|laten / achterlaten|v|A1|Eu deixo a chave na recepção.|Ik laat de sleutel bij de receptie.
+olhar|kijken|v|A1|Eu olho pela janela.|Ik kijk uit het raam.|prep=para
+visitar|bezoeken|v|A1|A gente visita os avós no domingo.|Wij bezoeken zondag de grootouders.
+convidar|uitnodigen|v|A1|Eu convido você para o meu aniversário.|Ik nodig je uit voor mijn verjaardag.
+trocar|ruilen / wisselen|v|A2|Eu troco dinheiro no banco.|Ik wissel geld bij de bank.
+dirigir|rijden (auto)|v|A1|Eu dirijo para o trabalho.|Ik rij naar mijn werk.
