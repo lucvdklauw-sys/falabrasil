@@ -1,0 +1,66 @@
+viagem|reis|nf|A0|Eu faço uma viagem ao Brasil em dezembro.|Ik maak in december een reis naar Brazilië.|pl=viagens
+passaporte|paspoort|nm|A1|Não esqueça o passaporte!|Vergeet je paspoort niet!
+mala|koffer|nf|A1|A minha mala é muito pesada.|Mijn koffer is erg zwaar.
+bagagem|bagage|nf|A1|Eu despachei a bagagem no aeroporto.|Ik heb de bagage op het vliegveld ingecheckt.|pl=bagagens
+reserva|reservering|nf|A1|Eu fiz uma reserva para sexta-feira.|Ik heb een reservering voor vrijdag gemaakt.
+turista|toerist|nmf|A1|Rio de Janeiro recebe muitos turistas.|Rio de Janeiro ontvangt veel toeristen.
+mapa|kaart (landkaart)|nm|A1|Você tem um mapa da cidade?|Heb je een kaart van de stad?
+guia|gids|nmf|A2|O guia mostrou os pontos turísticos.|De gids liet de bezienswaardigheden zien.
+ponto de ônibus|bushalte|nm|A1|O ponto de ônibus fica na esquina.|De bushalte is op de hoek.|pl=pontos de ônibus
+ida e volta|retour|exp|A1|Eu quero uma passagem de ida e volta.|Ik wil een retourticket.
+ingresso|toegangskaartje|nm|A1|Eu comprei dois ingressos para o show.|Ik heb twee kaartjes voor het concert gekocht.
+chegada|aankomst|nf|A1|A chegada do voo é às dez horas.|De aankomst van de vlucht is om tien uur.
+saída|vertrek / uitgang|nf|A1|A saída é por aquela porta.|De uitgang is via die deur.
+entrada|ingang|nf|A1|A entrada fica do outro lado.|De ingang is aan de andere kant.
+voo|vlucht|nm|A1|O meu voo sai às seis da manhã.|Mijn vlucht vertrekt om zes uur 's ochtends.
+portão|poort / gate|nm|A1|O portão de embarque é o número quinze.|De gate is nummer vijftien.|pl=portões
+embarque|instappen / boarding|nm|A2|O embarque começa em vinte minutos.|Het instappen begint over twintig minuten.
+alfândega|douane|nf|A2|Na alfândega eles abriram a minha mala.|Bij de douane openden ze mijn koffer.
+fronteira|grens|nf|A2|A gente atravessou a fronteira de carro.|Wij staken de grens met de auto over.
+destino|bestemming|nm|A1|Qual é o seu destino?|Wat is je bestemming?
+roteiro|reisroute|nm|A2|Nosso roteiro inclui três cidades.|Onze reisroute omvat drie steden.
+férias|vakantie|nf|A1|Eu estou de férias esta semana.|Ik heb deze week vakantie.|pl=férias
+pousada|pension / gastenverblijf|nf|A2|A gente ficou numa pousada perto da praia.|Wij verbleven in een pension bij het strand.
+documento|identiteitsbewijs / document|nm|A1|Você trouxe algum documento?|Heb je een identiteitsbewijs bij je?
+carteira de motorista|rijbewijs|nf|A2|Eu tenho carteira de motorista há cinco anos.|Ik heb al vijf jaar een rijbewijs.
+gasolina|benzine|nf|A1|A gasolina está cara.|De benzine is duur.
+posto de gasolina|tankstation|nm|A1|Tem um posto de gasolina na próxima esquina.|Er is een tankstation bij de volgende hoek.|pl=postos de gasolina
+estrada|weg (buiten de stad)|nf|A1|A estrada está bem movimentada.|De weg is erg druk.
+pedágio|tol|nm|A2|Nós pagamos o pedágio na estrada.|Wij betaalden de tol op de snelweg.
+trânsito|verkeer|nm|A1|O trânsito em São Paulo é terrível.|Het verkeer in São Paulo is verschrikkelijk.
+esquina|hoek (van de straat)|nf|A1|O banco fica na esquina.|De bank is op de hoek.
+endereço|adres|nm|A1|Qual é o seu endereço?|Wat is je adres?
+bilhete|briefje / kaartje|nm|A2|Ele deixou um bilhete na mesa.|Hij liet een briefje op tafel achter.
+cartão|kaart (pas)|nm|A1|Posso pagar com cartão?|Mag ik met een pas betalen?|pl=cartões
+passeio|wandeling / uitstapje|nm|A1|A gente fez um passeio pela cidade.|Wij maakten een wandeling door de stad.
+excursão|excursie|nf|A2|A excursão sai às oito da manhã.|De excursie vertrekt om acht uur 's ochtends.|pl=excursões
+ilha|eiland|nf|A1|Nós fomos de barco até a ilha.|Wij gingen met de boot naar het eiland.
+hospedagem|verblijf / accommodatie|nf|A2|A hospedagem inclui o café da manhã.|Het verblijf is inclusief ontbijt.
+assento|zitplaats|nm|A2|Eu prefiro o assento da janela.|Ik heb liever de stoel bij het raam.
+bonde|tram|nm|A2|O bonde de Santa Teresa é famoso.|De tram van Santa Teresa is beroemd.
+caminhão|vrachtwagen|nm|A1|Um caminhão bloqueou a rua.|Een vrachtwagen blokkeerde de straat.|pl=caminhões
+ciclovia|fietspad|nf|A2|A ciclovia vai até a praia.|Het fietspad loopt tot aan het strand.
+calçada|stoep|nf|A2|Os pedestres andam na calçada.|Voetgangers lopen op de stoep.
+ponte|brug|nf|A1|A ponte é muito antiga.|De brug is erg oud.
+placa|bord / nummerplaat|nf|A2|Leia a placa antes de entrar.|Lees het bord voordat je binnengaat.
+agência de viagens|reisbureau|nf|A2|Eu comprei o pacote na agência de viagens.|Ik kocht het pakket bij het reisbureau.|pl=agências de viagens
+pacote|pakket|nm|A2|O pacote inclui hotel e passeios.|Het pakket omvat hotel en uitstapjes.
+recibo|bonnetje|nm|A2|Você pode me dar o recibo?|Kun je me het bonnetje geven?
+fila|rij / wachtrij|nf|A1|A fila do banco está enorme.|De rij bij de bank is enorm.
+atraso|vertraging|nm|A2|O voo teve um atraso de uma hora.|De vlucht had een uur vertraging.
+balcão|balie / bar|nm|A2|Fale com o atendente no balcão.|Praat met de medewerker aan de balie.|pl=balcões
+cinto de segurança|veiligheidsgordel|nm|A2|Coloque o cinto de segurança.|Doe je veiligheidsgordel om.|pl=cintos de segurança
+carona|lift (meerijden)|nf|A2|Ele me deu uma carona até o centro.|Hij gaf me een lift naar het centrum.
+tarifa|tarief|nf|A2|A tarifa do ônibus subiu.|Het tarief van de bus is gestegen.
+norte|noorden|nm|A1|Manaus fica no norte do Brasil.|Manaus ligt in het noorden van Brazilië.
+sul|zuiden|nm|A1|Eu moro no sul do país.|Ik woon in het zuiden van het land.
+leste|oosten|nm|A2|O sol nasce no leste.|De zon komt op in het oosten.
+oeste|westen|nm|A2|O sol se põe no oeste.|De zon gaat onder in het westen.
+mala de mão|handbagage|nf|A2|Eu levo só a mala de mão.|Ik neem alleen handbagage mee.|pl=malas de mão
+conexão|overstap / verbinding|nf|A2|Eu perdi a conexão em Brasília.|Ik miste mijn overstap in Brasília.|pl=conexões
+escala|tussenstop|nf|A2|O voo tem uma escala em Lisboa.|De vlucht heeft een tussenstop in Lissabon.
+desembarque|uitstappen / aankomsthal|nm|A2|O desembarque é pela porta da frente.|Het uitstappen is via de voordeur.
+visto|visum|nm|A2|Você precisa de visto para viajar?|Heb je een visum nodig om te reizen?
+hóspede|gast (hotel)|nmf|A2|Os hóspedes tomam café às oito.|De gasten ontbijten om acht uur.
+recepção|receptie|nf|A1|Deixe a chave na recepção.|Laat de sleutel bij de receptie achter.|pl=recepções
+diária|dagtarief|nf|A2|A diária do hotel é cem reais.|Het dagtarief van het hotel is honderd real.
