@@ -1,0 +1,44 @@
+pais|ouders|nm|A0|Meus pais moram em São Paulo.|Mijn ouders wonen in São Paulo.|pl=pais
+família|familie|nf|A0|Minha família é muito unida.|Mijn familie is erg hecht.
+parente|familielid|nmf|A1|Um parente meu mora no Rio.|Een familielid van mij woont in Rio.
+sobrinho|neefje (zoon van broer/zus)|nm|A1|Meu sobrinho tem cinco anos.|Mijn neefje is vijf jaar.|f=sobrinha
+sobrinha|nichtje (dochter van broer/zus)|nf|A1|Minha sobrinha adora desenhar.|Mijn nichtje tekent graag.
+genro|schoonzoon|nm|A2|Meu genro trabalha num banco.|Mijn schoonzoon werkt bij een bank.
+nora|schoondochter|nf|A2|Minha nora cozinha muito bem.|Mijn schoondochter kookt erg goed.
+sogro|schoonvader|nm|A2|Meu sogro adora churrasco.|Mijn schoonvader houdt van barbecue.
+sogra|schoonmoeder|nf|A2|Minha sogra vem jantar hoje.|Mijn schoonmoeder komt vandaag eten.
+cunhado|zwager|nm|A2|Meu cunhado joga futebol comigo.|Mijn zwager voetbalt met mij.
+cunhada|schoonzus|nf|A2|Minha cunhada mora em Curitiba.|Mijn schoonzus woont in Curitiba.
+padrasto|stiefvader|nm|A2|Meu padrasto é muito gentil.|Mijn stiefvader is erg aardig.
+madrasta|stiefmoeder|nf|A2|A madrasta dela é simpática.|Haar stiefmoeder is sympathiek.
+namorado|vriend (relatie)|nm|A1|O namorado dela é brasileiro.|Haar vriend is Braziliaans.
+namorada|vriendin (relatie)|nf|A1|Minha namorada gosta de dançar.|Mijn vriendin houdt van dansen.
+noivo|verloofde (man) / bruidegom|nm|A2|O noivo chegou cedo à igreja.|De bruidegom kwam vroeg bij de kerk aan.
+noiva|verloofde (vrouw) / bruid|nf|A2|A noiva estava linda.|De bruid zag er prachtig uit.
+casamento|bruiloft / huwelijk|nm|A1|O casamento deles é em março.|Hun bruiloft is in maart.
+casal|stel|nm|A1|Eles são um casal muito simpático.|Zij zijn een erg sympathiek stel.
+casado|getrouwd|adj|A1|Meu irmão é casado há dez anos.|Mijn broer is al tien jaar getrouwd.|f=casada
+solteiro|alleenstaand / ongetrouwd|adj|A1|Eu ainda sou solteiro.|Ik ben nog ongetrouwd.|f=solteira
+divorciado|gescheiden|adj|A2|Ela é divorciada e tem dois filhos.|Zij is gescheiden en heeft twee kinderen.|f=divorciada
+gêmeo|tweelingbroer|nm|A2|Eu tenho um irmão gêmeo.|Ik heb een tweelingbroer.|f=gêmea
+avós|grootouders|nm|A1|Meus avós moram no interior.|Mijn grootouders wonen op het platteland.|pl=avós
+adulto|volwassene|nm|A1|Os adultos conversam na sala.|De volwassenen praten in de woonkamer.|f=adulta
+adolescente|tiener|nmf|A2|Minha filha é adolescente.|Mijn dochter is een tiener.
+padrinho|peetoom / getuige|nm|A2|Meu padrinho me deu uma bicicleta.|Mijn peetoom gaf me een fiets.
+madrinha|peettante|nf|A2|Minha madrinha mora longe.|Mijn peettante woont ver weg.
+afilhado|petekind|nm|A2|Meu afilhado faz aniversário hoje.|Mijn petekind is vandaag jarig.|f=afilhada
+gente|mensen|nf|A1|Muita gente vai à praia no domingo.|Veel mensen gaan op zondag naar het strand.
+relacionamento|relatie|nm|A2|O relacionamento deles é muito saudável.|Hun relatie is erg gezond.
+amor|liefde|nm|A1|O amor é mais importante que o dinheiro.|Liefde is belangrijker dan geld.|pl=amores
+beijo|kus|nm|A1|Ela deu um beijo no filho.|Zij gaf haar zoon een kus.
+abraço|knuffel|nm|A1|Eu dei um abraço forte na minha mãe.|Ik gaf mijn moeder een stevige knuffel.
+aniversário|verjaardag|nm|A1|Hoje é o aniversário da minha irmã.|Vandaag is mijn zus jarig.
+festa|feest|nf|A1|Vocês vão à festa no sábado?|Gaan jullie zaterdag naar het feest?
+presente|cadeau|nm|A1|Eu comprei um presente para você.|Ik heb een cadeau voor je gekocht.
+saudade|heimwee / gemis|nf|A2|Eu sinto saudade da minha família.|Ik mis mijn familie.
+carinho|genegenheid / tederheid|nm|A2|Ela trata os filhos com muito carinho.|Zij behandelt haar kinderen met veel genegenheid.
+confiança|vertrouwen|nf|A2|Eu tenho confiança em você.|Ik heb vertrouwen in je.
+namoro|verkering|nm|A2|O namoro deles começou na faculdade.|Hun verkering begon op de universiteit.
+colega|collega / klasgenoot|nmf|A1|Meu colega de trabalho é muito legal.|Mijn collega is erg aardig.
+conhecido|kennis|nm|A2|Ele é um conhecido meu.|Hij is een kennis van mij.|f=conhecida
+parceiro|partner|nm|A2|Meu parceiro de padel joga muito bem.|Mijn padelpartner speelt erg goed.|f=parceira
