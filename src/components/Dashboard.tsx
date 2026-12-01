@@ -20,6 +20,7 @@ export function Dashboard({
   onSelectCategory,
   getThemeProgress,
   onOpenModule,
+  onOpenVocab,
   level,
 }: {
   totalLearned: number;
@@ -30,6 +31,7 @@ export function Dashboard({
   onSelectCategory: (categoryId: string) => void;
   getThemeProgress: (themeId: string) => ThemeProgress;
   onOpenModule: (moduleId: string) => void;
+  onOpenVocab: () => void;
   level: number;
 }) {
   const goalReached = todayCount >= dailyGoal;
@@ -72,6 +74,23 @@ export function Dashboard({
           <span className="text-xs text-emerald-50/70">{goalReached ? "Doel gehaald! 🎉" : "woorden geoefend"}</span>
         </div>
       </motion.div>
+
+      <motion.button
+        initial={{ opacity: 0, y: 10 }}
+        animate={{ opacity: 1, y: 0 }}
+        onClick={onOpenVocab}
+        className="btn-pop mt-8 flex w-full items-center gap-4 rounded-[1.75rem] border-2 border-emerald-300 bg-gradient-to-br from-emerald-50 to-yellow-50 p-5 text-left shadow-sm transition-colors hover:border-emerald-400 sm:p-6"
+      >
+        <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-yellow-400 to-emerald-600 text-3xl text-white shadow" aria-hidden="true">
+          🧠
+        </span>
+        <span className="flex-1">
+          <span className="block font-display text-lg font-bold text-blue-950 sm:text-xl">Meu Vocabulário — 1.000 palavras</span>
+          <span className="mt-0.5 block text-sm text-blue-900/60">
+            Slim herhalen: woorden die je kent komen minder vaak terug. Continuar aprendendo →
+          </span>
+        </span>
+      </motion.button>
 
       {module1 && (
         <motion.button
