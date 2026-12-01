@@ -1,0 +1,57 @@
+lindo|mooi / prachtig|adj|A1|Que dia lindo!|Wat een prachtige dag!
+maravilhoso|wonderlijk|adj|A2|O jantar foi maravilhoso.|Het diner was geweldig.
+ótimo|uitstekend|adj|A1|Eu tive uma ideia ótima.|Ik had een uitstekend idee.
+péssimo|verschrikkelijk|adj|A2|O serviço foi péssimo.|De service was verschrikkelijk.
+melhor|beter / best|adj|A1|Este é o melhor restaurante da cidade.|Dit is het beste restaurant van de stad.|pl=melhores
+pior|slechter / slechtst|adj|A1|Hoje foi o pior dia da semana.|Vandaag was de slechtste dag van de week.|pl=piores
+alto|lang / hoog|adj|A1|O meu irmão é muito alto.|Mijn broer is erg lang.
+baixo|klein (lengte) / laag|adj|A1|A mesa é muito baixa.|De tafel is erg laag.
+gordo|dik|adj|A2|O gato está gordo.|De kat is dik.
+magro|dun / mager|adj|A2|Ele é alto e magro.|Hij is lang en dun.
+doce|zoet|adj|A1|Esse bolo é muito doce.|Deze cake is erg zoet.|pl=doces
+salgado|zout / hartig|adj|A1|A sopa está muito salgada.|De soep is erg zout.
+gostoso|lekker|adj|A1|Essa comida está muito gostosa!|Dit eten is erg lekker!
+fresco|vers / fris|adj|A1|O pão está fresco.|Het brood is vers.
+cheio|vol|adj|A1|O ônibus está cheio.|De bus is vol.
+vazio|leeg|adj|A1|O copo está vazio.|Het glas is leeg.
+aberto|open|adj|A1|A loja está aberta até as dez.|De winkel is open tot tien uur.
+fechado|gesloten|adj|A1|O banco está fechado hoje.|De bank is vandaag gesloten.
+pesado|zwaar|adj|A1|Essa mala é muito pesada.|Deze koffer is erg zwaar.
+leve|licht (gewicht)|adj|A2|A mochila está leve.|De rugzak is licht.|pl=leves
+duro|hard|adj|A2|O pão está duro.|Het brood is hard.
+macio|zacht|adj|A2|A cama é muito macia.|Het bed is erg zacht.
+largo|breed|adj|A2|A rua é larga.|De straat is breed.
+estreito|smal|adj|A2|O corredor é estreito.|De gang is smal.
+comprido|lang (voorwerp)|adj|A2|O cabelo dela é comprido.|Haar haar is lang.
+curto|kort|adj|A1|O filme é curto.|De film is kort.
+seguro|veilig|adj|A2|Este bairro é seguro.|Deze wijk is veilig.
+perigoso|gevaarlijk|adj|A2|Essa rua é perigosa à noite.|Deze straat is 's nachts gevaarlijk.
+importante|belangrijk|adj|A1|É importante estudar todo dia.|Het is belangrijk om elke dag te studeren.|pl=importantes
+necessário|nodig|adj|A2|É necessário fazer uma reserva.|Het is nodig om te reserveren.
+possível|mogelijk|adj|A1|É possível pagar com cartão?|Is het mogelijk om met een pas te betalen?|pl=possíveis
+impossível|onmogelijk|adj|A2|Isso é impossível!|Dat is onmogelijk!|pl=impossíveis
+diferente|anders / verschillend|adj|A1|Essa cidade é muito diferente.|Deze stad is erg anders.|pl=diferentes
+igual|gelijk / hetzelfde|adj|A1|Os dois são iguais.|De twee zijn hetzelfde.|pl=iguais
+certo|juist / goed|adj|A1|A resposta está certa.|Het antwoord is juist.
+errado|fout|adj|A1|Essa resposta está errada.|Dit antwoord is fout.
+livre|vrij|adj|A1|Esta mesa está livre?|Is deze tafel vrij?|pl=livres
+ocupado|bezet / druk|adj|A1|Eu estou muito ocupado hoje.|Ik ben vandaag erg druk.
+pronto|klaar|adj|A1|O jantar está pronto.|Het avondeten is klaar.
+simples|eenvoudig|adj|A1|É uma receita muito simples.|Het is een erg eenvoudig recept.|pl=simples
+complicado|ingewikkeld|adj|A2|O problema é complicado.|Het probleem is ingewikkeld.
+interessante|interessant|adj|A1|O livro é muito interessante.|Het boek is erg interessant.|pl=interessantes
+famoso|beroemd|adj|A1|Essa praia é famosa no mundo todo.|Dit strand is wereldberoemd.
+popular|populair|adj|A1|O futebol é muito popular.|Voetbal is erg populair.|pl=populares
+tradicional|traditioneel|adj|A2|Esta é uma festa tradicional.|Dit is een traditioneel feest.|pl=tradicionais
+moderno|modern|adj|A2|O prédio é muito moderno.|Het gebouw is erg modern.
+antigo|oud (antiek)|adj|A2|A igreja é muito antiga.|De kerk is erg oud.
+claro|licht / duidelijk|adj|A2|A sala é clara e ampla.|De woonkamer is licht en ruim.
+escuro|donker|adj|A1|O quarto está escuro.|De kamer is donker.
+silencioso|stil|adj|A2|O bairro é silencioso à noite.|De wijk is 's nachts stil.
+barulhento|lawaaierig|adj|A2|O restaurante é barulhento.|Het restaurant is lawaaierig.
+molhado|nat|adj|A1|O chão está molhado.|De vloer is nat.
+seco|droog|adj|A1|A toalha já está seca.|De handdoek is al droog.
+gelado|ijskoud|adj|A1|Eu quero uma cerveja bem gelada.|Ik wil een ijskoud biertje.
+rico|rijk|adj|A1|Ele é um homem rico.|Hij is een rijk man.
+pobre|arm|adj|A1|Essa região é pobre.|Deze regio is arm.|pl=pobres
+completo|volledig|adj|A2|O café da manhã é completo.|Het ontbijt is compleet.
