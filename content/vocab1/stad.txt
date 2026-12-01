@@ -1,0 +1,39 @@
+centro|centrum|nm|A1|Eu trabalho no centro da cidade.|Ik werk in het centrum van de stad.
+supermercado|supermarkt|nm|A1|Eu vou ao supermercado depois do trabalho.|Ik ga na mijn werk naar de supermarkt.
+padaria|bakkerij|nf|A1|A padaria abre às seis da manhã.|De bakkerij opent om zes uur 's ochtends.
+açougue|slagerij|nm|A2|A carne do açougue é muito fresca.|Het vlees van de slager is erg vers.
+feira|markt (straatmarkt)|nf|A1|Eu compro frutas na feira.|Ik koop fruit op de markt.
+shopping|winkelcentrum|nm|A1|A gente vai ao shopping no sábado.|Wij gaan zaterdag naar het winkelcentrum.|pl=shoppings
+livraria|boekwinkel|nf|A1|Eu comprei um livro na livraria.|Ik kocht een boek bij de boekwinkel.
+banca de jornal|krantenkiosk|nf|A2|A banca de jornal vende revistas.|De krantenkiosk verkoopt tijdschriften.|pl=bancas de jornal
+correio|postkantoor|nm|A1|Eu preciso ir ao correio.|Ik moet naar het postkantoor.
+biblioteca|bibliotheek|nf|A1|Eu estudo na biblioteca.|Ik studeer in de bibliotheek.
+museu|museum|nm|A1|O museu fecha às cinco horas.|Het museum sluit om vijf uur.
+delegacia|politiebureau|nf|A2|Ele foi à delegacia fazer uma queixa.|Hij ging naar het politiebureau om aangifte te doen.
+prefeitura|gemeentehuis|nf|A2|A prefeitura fica perto da praça.|Het gemeentehuis is bij het plein.
+rodoviária|busstation|nf|A2|A rodoviária está sempre lotada.|Het busstation zit altijd vol.
+caixa eletrônico|geldautomaat|nm|A2|Eu saquei dinheiro no caixa eletrônico.|Ik nam geld op bij de geldautomaat.|pl=caixas eletrônicos
+troco|wisselgeld|nm|A1|O senhor esqueceu o troco.|U vergat uw wisselgeld.
+preço|prijs|nm|A1|Qual é o preço desta camisa?|Wat is de prijs van dit overhemd?
+desconto|korting|nm|A1|Tem desconto para estudantes?|Is er korting voor studenten?
+promoção|aanbieding|nf|A2|Esse produto está em promoção.|Dit product is in de aanbieding.|pl=promoções
+tamanho|maat / grootte|nm|A1|Qual é o seu tamanho?|Wat is jouw maat?
+probador|paskamer|nm|A2|Onde fica o probador?|Waar is de paskamer?
+sacola|tas (draagtas)|nf|A2|Você quer uma sacola?|Wil je een tas?
+carrinho|winkelwagen|nm|A1|Eu coloquei o leite no carrinho.|Ik legde de melk in het winkelwagentje.
+vizinhança|buurt|nf|A2|A vizinhança é muito segura.|De buurt is erg veilig.
+bar|café / kroeg|nm|A1|A gente toma uma cerveja no bar.|Wij drinken een biertje in de kroeg.
+lanchonete|snackbar|nf|A2|Eu comi um lanche na lanchonete.|Ik at een snack in de snackbar.
+cabeleireiro|kapper|nm|A2|Eu tenho hora no cabeleireiro hoje.|Ik heb vandaag een afspraak bij de kapper.|f=cabeleireira
+lavanderia|wasserette|nf|A2|Eu levei a camisa à lavanderia.|Ik bracht het overhemd naar de wasserette.
+oficina|garage (werkplaats)|nf|A2|O carro está na oficina.|De auto staat in de garage.
+fábrica|fabriek|nf|A2|Meu tio trabalha numa fábrica.|Mijn oom werkt in een fabriek.
+favela|favela (wijk)|nf|A2|Muita gente mora em favelas no Rio.|Veel mensen wonen in favela's in Rio.
+carteira|portemonnee|nf|A1|Eu perdi a minha carteira.|Ik ben mijn portemonnee kwijt.
+bolsa|tas|nf|A1|Ela guarda as chaves na bolsa.|Zij bewaart de sleutels in haar tas.
+sorveteria|ijssalon|nf|A2|A sorveteria fica perto da praia.|De ijssalon is bij het strand.
+estacionamento|parkeerplaats|nm|A2|O estacionamento está cheio.|De parkeerplaats is vol.
+mercadinho|buurtsupermarkt|nm|A2|Eu comprei pão no mercadinho.|Ik kocht brood bij de buurtsupermarkt.
+ótica|opticien|nf|A2|Eu comprei os óculos na ótica.|Ik kocht mijn bril bij de opticien.
+floricultura|bloemenwinkel|nf|A2|Ele comprou flores na floricultura.|Hij kocht bloemen bij de bloemenwinkel.
+quarteirão|huizenblok|nm|A2|A farmácia fica a dois quarteirões daqui.|De apotheek is twee huizenblokken hiervandaan.|pl=quarteirões
