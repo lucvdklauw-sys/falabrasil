@@ -1,0 +1,50 @@
+muito|erg / veel|adv|A0|Eu gosto muito de você.|Ik vind je erg leuk.
+pouco|weinig / een beetje|adv|A1|Eu falo um pouco de português.|Ik spreek een beetje Portugees.
+mais|meer / nog|adv|A0|Eu quero mais água.|Ik wil meer water.
+menos|minder|adv|A1|Eu como menos carne agora.|Ik eet nu minder vlees.
+bem|goed|adv|A0|Eu estou bem, obrigado.|Het gaat goed, dank je.
+mal|slecht / kwalijk|adv|A1|Eu dormi mal ontem.|Ik heb gisteren slecht geslapen.
+aqui|hier|adv|A0|Eu moro aqui perto.|Ik woon hier dichtbij.
+ali|daar (iets verderop)|adv|A1|O banheiro é ali.|Het toilet is daar.
+lá|daar (ver weg)|adv|A1|A gente se vê lá!|We zien elkaar daar!
+perto|dichtbij|adv|A1|A praia fica perto daqui.|Het strand is hier dichtbij.
+longe|ver|adv|A1|A minha casa fica longe.|Mijn huis is ver weg.
+agora|nu|adv|A0|Eu preciso ir agora.|Ik moet nu gaan.
+depois|daarna / later|adv|A1|A gente conversa depois.|We praten later.
+antes|eerder / ervoor|adv|A1|Eu cheguei antes de você.|Ik kwam eerder aan dan jij.
+sempre|altijd|adv|A1|Eu sempre tomo café de manhã.|Ik drink altijd 's ochtends koffie.
+nunca|nooit|adv|A1|Eu nunca comi feijoada.|Ik heb nooit feijoada gegeten.
+às vezes|soms|adv|A1|Às vezes a gente come fora.|Soms eten wij buiten de deur.
+já|al / reeds|adv|A1|Eu já terminei o trabalho.|Ik heb mijn werk al afgerond.
+ainda|nog / nog steeds|adv|A1|Eu ainda não comi.|Ik heb nog niet gegeten.
+cedo|vroeg|adv|A1|Eu acordo cedo todos os dias.|Ik word elke dag vroeg wakker.
+também|ook|adv|A0|Eu também gosto de café.|Ik hou ook van koffie.
+só|alleen / maar|adv|A1|Eu só quero descansar.|Ik wil alleen maar rusten.
+talvez|misschien|adv|A1|Talvez eu vá à praia amanhã.|Misschien ga ik morgen naar het strand.
+quase|bijna|adv|A1|Eu quase perdi o ônibus.|Ik miste de bus bijna.
+de novo|opnieuw|adv|A1|Pode repetir de novo, por favor?|Kun je het nog eens herhalen, alsjeblieft?
+junto|samen|adv|A1|A gente vai junto ao cinema.|Wij gaan samen naar de bioscoop.
+devagar|langzaam|adv|A1|Fale mais devagar, por favor.|Praat langzamer, alsjeblieft.
+depressa|snel|adv|A2|Ande depressa, estamos atrasados!|Loop snel, we zijn te laat!
+logo|zo meteen / meteen|adv|A1|Eu volto logo.|Ik ben zo terug.
+então|dus / dan|conj|A1|Está chovendo, então vou ficar em casa.|Het regent, dus ik blijf thuis.
+mas|maar|conj|A0|Eu quero ir, mas estou cansado.|Ik wil gaan, maar ik ben moe.
+ou|of|conj|A0|Você prefere café ou chá?|Heb je liever koffie of thee?
+porque|omdat|conj|A1|Eu estou feliz porque é sexta-feira.|Ik ben blij omdat het vrijdag is.
+porém|echter|conj|A2|Eu gosto dele, porém não o conheço bem.|Ik mag hem, maar ik ken hem niet goed.
+quando|wanneer / als|conj|A1|Quando você chega?|Wanneer kom je aan?
+se|als / of|conj|A1|Se chover, a gente fica em casa.|Als het regent, blijven wij thuis.
+que|dat / die / wat|conj|A1|Eu acho que ele chegou.|Ik denk dat hij is aangekomen.
+como|hoe / zoals|adv|A1|Como você se chama?|Hoe heet je?
+onde|waar|adv|A0|Onde você mora?|Waar woon je?
+enquanto|terwijl|conj|A2|Eu leio enquanto você cozinha.|Ik lees terwijl jij kookt.
+até|tot / zelfs|adv|A1|Eu trabalho até as cinco.|Ik werk tot vijf uur.
+desde|sinds|prep|A2|Eu moro aqui desde 2020.|Ik woon hier sinds 2020.
+portanto|daarom / dus|conj|A2|Choveu muito, portanto o jogo foi cancelado.|Het regende veel, daarom is de wedstrijd afgelast.
+por isso|daarom|exp|A1|Eu estou cansado, por isso vou dormir.|Ik ben moe, daarom ga ik slapen.
+além disso|bovendien|exp|A2|É barato e, além disso, é bom.|Het is goedkoop en bovendien goed.
+por exemplo|bijvoorbeeld|exp|A1|Eu gosto de frutas, por exemplo, manga.|Ik hou van fruit, bijvoorbeeld mango.
+ou seja|met andere woorden|exp|A2|Eu sou vegetariano, ou seja, não como carne.|Ik ben vegetariër, dus ik eet geen vlees.
+e|en|conj|A0|Eu tenho um irmão e uma irmã.|Ik heb een broer en een zus.
+aí|dan / daar|adv|A2|Aí eu falei para ele esperar.|Toen zei ik tegen hem dat hij moest wachten.
+demais|te veel / heel erg|adv|A2|Esse filme é bom demais!|Deze film is supergoed!
