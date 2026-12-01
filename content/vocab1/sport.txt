@@ -1,0 +1,50 @@
+esporte|sport|nm|A1|Que esporte você pratica?|Welke sport beoefen je?
+futebol|voetbal|nm|A0|O futebol é a paixão dos brasileiros.|Voetbal is de passie van de Brazilianen.
+padel|padel|nm|A1|Eu jogo padel duas vezes por semana.|Ik speel twee keer per week padel.
+tênis|tennis / sportschoen|nm|A1|Ele joga tênis aos sábados.|Hij speelt zaterdag tennis.|pl=tênis
+vôlei|volleybal|nm|A1|A gente joga vôlei na praia.|Wij spelen volleybal op het strand.
+basquete|basketbal|nm|A1|Meu filho joga basquete na escola.|Mijn zoon speelt basketbal op school.
+natação|zwemmen (sport)|nf|A2|Eu faço natação de manhã.|Ik zwem 's ochtends.
+corrida|hardlopen / race|nf|A1|Eu faço corrida no parque.|Ik ga hardlopen in het park.
+academia|sportschool|nf|A1|Eu vou à academia depois do trabalho.|Ik ga na mijn werk naar de sportschool.
+ginástica|gymnastiek / fitness|nf|A2|Ela faz ginástica todos os dias.|Zij doet elke dag fitness.
+treino|training|nm|A1|O treino começa às seis da tarde.|De training begint om zes uur 's middags.
+treinador|trainer|nm|A2|O treinador chamou o time.|De trainer riep het team bij elkaar.|f=treinadora
+jogador|speler|nm|A1|Ele é um jogador muito rápido.|Hij is een erg snelle speler.|f=jogadora
+time|team (sport)|nm|A1|Qual é o seu time?|Voor welk team ben je?
+jogo|wedstrijd / spel|nm|A1|O jogo começa às nove.|De wedstrijd begint om negen uur.
+partida|wedstrijd / vertrek|nf|A2|A partida terminou empatada.|De wedstrijd eindigde in een gelijkspel.
+gol|doelpunt|nm|A1|Ele fez um gol lindo.|Hij maakte een prachtig doelpunt.|pl=gols
+bola|bal|nf|A1|Passa a bola para mim!|Geef de bal aan mij!
+quadra|veld / baan|nf|A1|A quadra de padel está livre.|De padelbaan is vrij.
+raquete|racket|nf|A1|Eu esqueci a raquete em casa.|Ik heb mijn racket thuis vergeten.
+rede|net|nf|A2|A bola bateu na rede.|De bal raakte het net.
+campeonato|kampioenschap / competitie|nm|A2|Nosso time ganhou o campeonato.|Ons team won het kampioenschap.
+torcida|supporters|nf|A2|A torcida cantou o jogo inteiro.|De supporters zongen de hele wedstrijd.
+torcedor|supporter|nm|A2|Ele é um torcedor fanático.|Hij is een fanatieke supporter.|f=torcedora
+vitória|overwinning|nf|A1|A vitória foi merecida.|De overwinning was verdiend.
+derrota|nederlaag|nf|A2|A derrota foi dolorosa.|De nederlaag was pijnlijk.
+empate|gelijkspel|nm|A2|O jogo terminou em empate.|De wedstrijd eindigde in een gelijkspel.
+árbitro|scheidsrechter|nm|A2|O árbitro apitou o fim do jogo.|De scheidsrechter floot het einde van de wedstrijd.
+estádio|stadion|nm|A1|O estádio estava lotado.|Het stadion zat vol.
+piscina|zwembad|nf|A1|A gente nada na piscina do prédio.|Wij zwemmen in het zwembad van het gebouw.
+surfe|surfen|nm|A1|O surfe é muito popular no Brasil.|Surfen is erg populair in Brazilië.
+caminhada|wandeling|nf|A1|Eu faço uma caminhada todas as manhãs.|Ik maak elke ochtend een wandeling.
+ioga|yoga|nf|A2|Ela pratica ioga em casa.|Zij beoefent yoga thuis.
+dança|dans|nf|A1|A dança é uma parte da cultura brasileira.|Dans is een deel van de Braziliaanse cultuur.
+música|muziek|nf|A1|Eu escuto música no ônibus.|Ik luister naar muziek in de bus.
+filme|film|nm|A1|A gente viu um filme ontem.|Wij hebben gisteren een film gekeken.
+cinema|bioscoop|nm|A1|Você quer ir ao cinema hoje?|Wil je vandaag naar de bioscoop?
+teatro|theater|nm|A1|O teatro fica no centro da cidade.|Het theater ligt in het centrum van de stad.
+show|concert / show|nm|A1|O show começa às dez da noite.|Het concert begint om tien uur 's avonds.
+passatempo|hobby|nm|A2|Qual é o seu passatempo favorito?|Wat is je favoriete hobby?
+violão|akoestische gitaar|nm|A2|Meu pai toca violão muito bem.|Mijn vader speelt heel goed gitaar.|pl=violões
+série|serie|nf|A1|Eu assisto a uma série todas as noites.|Ik kijk elke avond een serie.
+leitura|lezen / lectuur|nf|A2|A leitura me relaxa.|Lezen ontspant me.
+pescaria|vissen (hobby)|nf|A2|Meu avô adora pescaria.|Mijn opa houdt van vissen.
+fim de semana|weekend|nm|A1|O que você vai fazer no fim de semana?|Wat ga je in het weekend doen?|pl=fins de semana
+programa|plan / programma|nm|A2|Qual é o programa de hoje?|Wat is het plan voor vandaag?
+placar|stand / scorebord|nm|A2|O placar está dois a um.|De stand is twee-een.
+saque|service (aanslag)|nm|A2|O saque dele é muito forte.|Zijn service is erg sterk.
+ponto|punt|nm|A1|Nós ganhamos o ponto.|Wij wonnen het punt.
+carnaval|carnaval|nm|A1|O carnaval no Brasil dura vários dias.|Carnaval in Brazilië duurt meerdere dagen.
