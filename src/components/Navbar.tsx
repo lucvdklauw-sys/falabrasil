@@ -50,6 +50,7 @@ export function Navbar({
 
         <nav className="flex flex-wrap items-center justify-end gap-1 sm:gap-2" aria-label="Hoofdnavigatie">
           {navItem("dashboard", "Start", "🏠")}
+          {navItem("vocab", "Vocabulário", "🇧🇷")}
           {navItem("mywords", "Mijn woorden", "📚")}
           {navItem("dictionary", "Woordenboek", "📖")}
           {navItem("typetest", "Schrijftest", "✍️")}
