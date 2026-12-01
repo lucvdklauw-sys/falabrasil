@@ -1,0 +1,60 @@
+emoção|emotie|nf|A2|Ela chorou de emoção.|Zij huilde van ontroering.|pl=emoções
+sentimento|gevoel|nm|A2|Eu tenho um sentimento estranho.|Ik heb een vreemd gevoel.
+alegria|vreugde|nf|A1|Foi uma alegria ver você!|Het was een plezier jou te zien!
+tristeza|verdriet|nf|A1|Eu senti uma grande tristeza.|Ik voelde groot verdriet.
+raiva|woede|nf|A1|Ele ficou com raiva do atraso.|Hij werd boos over de vertraging.
+medo|angst|nm|A1|Eu tenho medo de avião.|Ik ben bang om te vliegen.
+surpresa|verrassing|nf|A1|Que surpresa boa!|Wat een leuke verrassing!
+vergonha|schaamte|nf|A2|Eu tenho vergonha de falar em público.|Ik schaam me om in het openbaar te spreken.
+ciúme|jaloezie|nm|A2|Ela sente ciúme do irmão.|Zij is jaloers op haar broer.
+orgulho|trots|nm|A2|Eu tenho orgulho de você.|Ik ben trots op je.
+esperança|hoop|nf|A2|Eu ainda tenho esperança.|Ik heb nog hoop.
+preocupação|zorg|nf|A2|A minha maior preocupação é o prazo.|Mijn grootste zorg is de deadline.|pl=preocupações
+humor|humeur|nm|A2|Hoje eu estou de bom humor.|Vandaag ben ik in een goed humeur.
+personalidade|persoonlijkheid|nf|A2|Ela tem uma personalidade forte.|Zij heeft een sterke persoonlijkheid.
+coragem|moed|nf|A2|Ele teve coragem de dizer a verdade.|Hij had de moed om de waarheid te zeggen.|pl=coragens
+paciência|geduld|nf|A1|Tenha paciência, vai dar certo.|Heb geduld, het komt goed.
+calma|rust|nf|A1|Calma, vai dar tudo certo!|Rustig maar, het komt goed!
+estresse|stress|nm|A2|O trabalho me causa muito estresse.|Mijn werk geeft me veel stress.
+felicidade|geluk (gevoel)|nf|A1|Felicidade é estar com a família.|Geluk is bij je familie zijn.
+sorte|geluk (mazzel)|nf|A1|Boa sorte na prova!|Veel succes (geluk) met je toets!
+nervoso|nerveus|adj|A1|Eu fico nervoso antes das provas.|Ik word nerveus voor toetsen.|f=nervosa
+ansioso|angstig / ongeduldig|adj|A2|Estou ansioso para a viagem.|Ik kijk erg uit naar de reis.|f=ansiosa
+calmo|kalm|adj|A1|Ele é um homem muito calmo.|Hij is een erg kalme man.|f=calma
+tímido|verlegen|adj|A1|Minha filha é muito tímida.|Mijn dochter is erg verlegen.|f=tímida
+simpático|sympathiek|adj|A1|O vizinho é muito simpático.|De buurman is erg sympathiek.|f=simpática
+educado|beleefd|adj|A1|Ele é muito educado com todos.|Hij is erg beleefd tegen iedereen.|f=educada
+gentil|vriendelijk|adj|A2|A vendedora foi muito gentil.|De verkoopster was erg vriendelijk.|pl=gentis
+generoso|gul|adj|A2|Ela é muito generosa com os amigos.|Zij is erg gul voor haar vrienden.|f=generosa
+honesto|eerlijk|adj|A2|Eu prefiro ser honesto com você.|Ik ben liever eerlijk tegen je.|f=honesta
+inteligente|slim|adj|A1|O seu filho é muito inteligente.|Je zoon is erg slim.|pl=inteligentes
+esperto|slim / gewiekst|adj|A2|Ele é esperto e aprende rápido.|Hij is pienter en leert snel.|f=esperta
+preguiçoso|lui|adj|A2|Hoje eu estou preguiçoso.|Vandaag ben ik lui.|f=preguiçosa
+engraçado|grappig|adj|A1|O seu amigo é muito engraçado.|Je vriend is erg grappig.|f=engraçada
+sério|serieus|adj|A1|Você está falando sério?|Meen je dat serieus?|f=séria
+divertido|leuk / amusant|adj|A1|A festa foi muito divertida.|Het feest was erg leuk.|f=divertida
+chato|vervelend / saai|adj|A1|Esse filme é muito chato.|Deze film is erg saai.|f=chata
+legal|leuk / cool|adj|A1|A gente se divertiu, foi muito legal!|Wij hadden plezier, het was erg leuk!|pl=legais
+animado|opgewekt / enthousiast|adj|A1|Eles estão animados para a festa.|Zij zijn enthousiast voor het feest.|f=animada
+preocupado|bezorgd|adj|A1|Eu estou preocupado com você.|Ik maak me zorgen om je.|f=preocupada
+orgulhoso|trots|adj|A2|Meus pais estão orgulhosos de mim.|Mijn ouders zijn trots op mij.|f=orgulhosa
+surpreso|verrast|adj|A2|Eu fiquei surpreso com a notícia.|Ik was verrast door het nieuws.|f=surpresa
+apaixonado|verliefd|adj|A2|Ele está apaixonado por ela.|Hij is verliefd op haar.|f=apaixonada
+corajoso|moedig|adj|A2|Ela foi muito corajosa.|Zij was erg moedig.|f=corajosa
+paciente|geduldig|adj|A2|Você precisa ser paciente com as crianças.|Je moet geduldig zijn met de kinderen.|pl=pacientes
+teimoso|koppig|adj|A2|Meu pai é muito teimoso.|Mijn vader is erg koppig.|f=teimosa
+irritado|geïrriteerd|adj|A2|Ele ficou irritado com o barulho.|Hij raakte geïrriteerd door het lawaai.|f=irritada
+entediado|verveeld|adj|A2|Eu estou entediado em casa.|Ik verveel me thuis.|f=entediada
+tranquilo|rustig / relaxed|adj|A1|O bairro é muito tranquilo.|De wijk is erg rustig.|f=tranquila
+carinhoso|lief / aanhankelijk|adj|A2|A minha avó é muito carinhosa.|Mijn oma is erg lief.|f=carinhosa
+sensível|gevoelig|adj|A2|Ela é muito sensível.|Zij is erg gevoelig.|pl=sensíveis
+curioso|nieuwsgierig|adj|A2|A criança é muito curiosa.|Het kind is erg nieuwsgierig.|f=curiosa
+criativo|creatief|adj|A2|Meu colega é muito criativo.|Mijn collega is erg creatief.|f=criativa
+responsável|verantwoordelijk|adj|A2|Você é responsável por esse projeto.|Jij bent verantwoordelijk voor dit project.|pl=responsáveis
+otimista|optimistisch|adj|A2|Eu sou otimista com o futuro.|Ik ben optimistisch over de toekomst.|pl=otimistas
+sozinho|alleen|adj|A1|Eu moro sozinho.|Ik woon alleen.|f=sozinha
+grato|dankbaar|adj|A2|Eu sou muito grato pela sua ajuda.|Ik ben erg dankbaar voor je hulp.|f=grata
+decepcionado|teleurgesteld|adj|A2|Estou decepcionado com o resultado.|Ik ben teleurgesteld over het resultaat.|f=decepcionada
+assustado|geschrokken / bang|adj|A2|A criança ficou assustada com o barulho.|Het kind schrok van het lawaai.|f=assustada
+aliviado|opgelucht|adj|A2|Eu fiquei aliviado quando passei.|Ik was opgelucht toen ik slaagde.|f=aliviada
+envergonhado|beschaamd|adj|A2|Ele ficou envergonhado.|Hij schaamde zich.|f=envergonhada
