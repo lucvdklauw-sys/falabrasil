@@ -1,0 +1,42 @@
+sangue|bloed|nm|A1|O médico tirou sangue do meu braço.|De dokter nam bloed af uit mijn arm.
+osso|bot|nm|A1|Ele quebrou um osso da perna.|Hij brak een bot in zijn been.
+músculo|spier|nm|A2|Eu sinto dor no músculo da perna.|Ik voel pijn in de spier van mijn been.
+ombro|schouder|nm|A1|Meu ombro dói depois do treino.|Mijn schouder doet pijn na de training.
+cotovelo|elleboog|nm|A2|Ela bateu o cotovelo na mesa.|Zij stootte haar elleboog tegen de tafel.
+tornozelo|enkel|nm|A2|Eu torci o tornozelo no jogo.|Ik verstuikte mijn enkel tijdens de wedstrijd.
+unha|nagel|nf|A1|Ela pintou as unhas de vermelho.|Zij lakte haar nagels rood.
+garganta|keel|nf|A1|Eu estou com dor de garganta.|Ik heb keelpijn.
+rosto|gezicht|nm|A1|Ela lavou o rosto com água fria.|Zij waste haar gezicht met koud water.
+testa|voorhoofd|nf|A2|Ele tem uma cicatriz na testa.|Hij heeft een litteken op zijn voorhoofd.
+sobrancelha|wenkbrauw|nf|A2|Ela levantou a sobrancelha.|Zij trok haar wenkbrauw op.
+bochecha|wang|nf|A2|A criança tem as bochechas vermelhas.|Het kind heeft rode wangen.
+queixo|kin|nm|A2|Ele tem uma barba no queixo.|Hij heeft een baard op zijn kin.
+lábio|lip|nm|A2|Meu lábio está seco.|Mijn lip is droog.
+peito|borst|nm|A1|Eu sinto uma dor no peito.|Ik voel een pijn op mijn borst.
+cintura|taille|nf|A2|Essa calça é apertada na cintura.|Deze broek zit strak om de taille.
+quadril|heup|nm|A2|Minha avó tem dor no quadril.|Mijn oma heeft pijn aan haar heup.
+estômago|maag|nm|A1|Estou com dor de estômago.|Ik heb buikpijn (maagpijn).
+pulmão|long|nm|A2|Fumar faz mal para o pulmão.|Roken is slecht voor de long.|pl=pulmões
+cérebro|hersenen|nm|A2|O cérebro precisa de descanso.|De hersenen hebben rust nodig.
+saúde|gezondheid|nf|A1|Saúde é o mais importante.|Gezondheid is het belangrijkste.
+doença|ziekte|nf|A2|Essa doença é muito rara.|Deze ziekte is zeer zeldzaam.
+dor|pijn|nf|A1|Eu tenho dor de cabeça.|Ik heb hoofdpijn.|pl=dores
+febre|koorts|nf|A1|A criança está com febre.|Het kind heeft koorts.
+gripe|griep|nf|A1|Eu estou com gripe.|Ik heb de griep.
+resfriado|verkoudheid|nm|A2|Eu peguei um resfriado.|Ik heb een verkoudheid opgelopen.
+tosse|hoest|nf|A2|A tosse não passa.|De hoest gaat niet weg.
+remédio|medicijn|nm|A1|Eu tomo um remédio duas vezes por dia.|Ik neem twee keer per dag een medicijn.
+médico|dokter|nm|A1|Eu tenho consulta com o médico hoje.|Ik heb vandaag een afspraak bij de dokter.|f=médica
+enfermeiro|verpleger|nm|A1|A enfermeira me deu uma injeção.|De verpleegster gaf me een injectie.|f=enfermeira
+dentista|tandarts|nmf|A1|Eu vou ao dentista amanhã.|Ik ga morgen naar de tandarts.
+consulta|afspraak (arts) / consult|nf|A1|Eu marquei uma consulta para segunda.|Ik heb een afspraak gemaakt voor maandag.
+receita|recept (medisch of koken)|nf|A2|O médico me deu uma receita.|De dokter gaf me een recept.
+exame|onderzoek (medisch) / examen|nm|A2|Eu fiz um exame de sangue.|Ik heb een bloedonderzoek laten doen.
+vacina|vaccin|nf|A2|Eu tomei a vacina contra a gripe.|Ik heb het griepvaccin gehad.
+ferida|wond|nf|A2|A ferida no joelho está sarando.|De wond aan mijn knie geneest.
+alergia|allergie|nf|A2|Eu tenho alergia a amendoim.|Ik ben allergisch voor pinda's.
+pressão|bloeddruk / druk|nf|A2|A minha pressão está alta.|Mijn bloeddruk is hoog.|pl=pressões
+sono|slaap / slaperigheid|nm|A1|Eu estou com muito sono.|Ik ben erg slaperig.
+grávida|zwanger|adj|A1|Minha irmã está grávida.|Mijn zus is zwanger.
+ambulância|ambulance|nf|A1|Chame uma ambulância, rápido!|Bel een ambulance, snel!
+curativo|pleister / verband|nm|A2|Eu coloquei um curativo no dedo.|Ik heb een pleister op mijn vinger gedaan.
